@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found - Piano with Aneta</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <style>
+        nav {
+            height: 65px !important; 
+            padding-top: 0 !important; 
+            padding-bottom: 0 !important;
+        }
+
+        nav ul {
+            align-items: center; 
+            margin-right: 50px; 
+        }
+        
+        nav a {
+            white-space: nowrap; 
+        }
+        
+        .nav-cta-btn {
+            background-color: #f4d0a4 !important; 
+            color: #000000 !important; 
+            padding: 12px 24px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .nav-cta-btn:hover {
+            background-color: #d6a469 !important; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            color: #ffffff !important;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo" style="width: 50px; height: 50px; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; text-decoration: none;">
+            <img src="/images/logo_white.webp" alt="Piano with Aneta Logo" style="width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.5) translateX(0px) translateY(-3px);">
+        </a>
+        
+        <div class="hamburger" id="hamburgerMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul id="navLinks">
+            <li><a href="/">HOME</a></li>
+            <li><a href="/aboutme">ABOUT ME</a></li>
+            <li><a href="/lessons">LESSONS</a></li>
+            <li><a href="/lessons#fee">FEE</a></li>
+            <li><a href="/testimonial">TESTIMONIALS</a></li>
+            <li><a href="/contact">CONTACT</a></li>
+            <li><a href="/triallesson" class="nav-cta-btn">BOOK A TRIAL LESSON</a></li>
+        </ul>
+    </nav>
+
+    <section class="intro-section" style="align-items: center; justify-content: center; min-height: 50vh; text-align: center;">
+        <div class="intro-text" style="color: #000000; max-width: 640px; margin: 0 auto;">
+            <h1 style="font-family: 'Dancing Script', cursive; font-size: 3rem; margin-bottom: 20px;">Oops, this page hit a wrong note</h1>
+            <p>The page you are looking for doesn't exist or has moved.</p>
+            <p style="margin-top: 30px;"><a href="/" class="btn-solid">GO TO HOMEPAGE</a></p>
+            <p style="margin-top: 20px;"><a href="/lessons">Lessons &amp; pricing</a> · <a href="/triallesson">Book a trial lesson</a> · <a href="/contact">Contact</a></p>
+        </div>
+    </section>
+
+    <section class="cta-footer-section">
+        <div class="cta-buttons">
+            <a href="/triallesson#dotaznik" class="btn-solid">BOOK A TRIAL LESSON</a>
+            <button onclick="navigator.clipboard.writeText('pianowithaneta@gmail.com'); alert('Email copied to clipboard!');" class="btn-outline-white">✉ COPY MY EMAIL</button>
+        </div>
+        
+        <footer>
+            <p>© 2026 Piano with Aneta. All rights reserved.</p>
+            <p><a href="/privacy" style="color: #888; text-decoration: underline;">Privacy Policy</a> | Website by Kessy Yako Studios</p>
+        </footer>
+    </section>
+
+    <script>
+        const hamburger = document.getElementById('hamburgerMenu');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>
